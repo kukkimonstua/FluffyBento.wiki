@@ -1,1 +1,1 @@
-Welcome to the FluffyBento wiki!
+Welcome to the FluffyBento blog!
