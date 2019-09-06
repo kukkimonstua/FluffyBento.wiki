@@ -1,5 +1,5 @@
 Welcome to team FluffyBento!
-![FluffyBento](https://imgur.com/bSgomgi)
+![FluffyBento](https://i.imgur.com/bSgomgi.png)
 ## Members:
 * Andy Bae
 * Howard Chu
