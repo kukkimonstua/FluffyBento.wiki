@@ -3,6 +3,6 @@ Welcome to team FluffyBento!
 	title="FluffyBento" width="300" height="300" /> </p>
 
 ## Members:
-## ⋅⋅⋅Andy Bae
+##    Andy Bae
 * ## Howard Chu
 * ## [Emily Chow](https://github.com/kukkimonstua/FluffyBento/wiki/emily)
