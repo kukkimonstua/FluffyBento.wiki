@@ -1,4 +1,4 @@
-Welcome to the FluffyBento blog!
+Welcome to team FluffyBento!
 ## Members:
 * Andy Bae
 * Howard Chu
