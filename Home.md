@@ -1,5 +1,5 @@
 Welcome to the FluffyBento blog!
-# Members:
+## Members:
 * Andy Bae
 * Howard Chu
 * Emily Chow
