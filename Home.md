@@ -4,5 +4,5 @@ Welcome to team FluffyBento!
 
 ## Members:
 * ## Andy Bae
-* ## Howard Chu
+* ## [Howard Chu](https://github.com/kukkimonstua/FluffyBento/wiki/Howard)
 * ## [Emily Chow](https://github.com/kukkimonstua/FluffyBento/wiki/emily)
