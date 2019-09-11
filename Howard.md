@@ -1,1 +1,1 @@
-Hello Hello
+# Week 1 personal blog (2019/9/10)
