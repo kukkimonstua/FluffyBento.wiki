@@ -1,1 +1,1 @@
-Hello
+Hello and welcome to Andy Bae's blog for Team FluffyBento's latest project!
