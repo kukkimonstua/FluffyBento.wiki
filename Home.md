@@ -1,6 +1,6 @@
 Welcome to team FluffyBento!
 <p align="center"><img src="https://i.imgur.com/bSgomgi.png" alt="FluffyBento"
-	title="FluffyBento" width="300" height="300" /> </p>
+	title="FluffyBento" width="300" height="auto" /> </p>
 
 ## Members:
 * ## [Andy Bae](https://github.com/kukkimonstua/FluffyBento/wiki/Andy)
