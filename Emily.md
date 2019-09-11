@@ -1,6 +1,6 @@
 # Week 1
 Created the FluffyBento repo on Github, Wiki for blogging, and team logo.
-Got familiar with Github and markdown language to format the Wiki for better readability.
+<br?Got familiar with Github and markdown language to format the Wiki for better readability.</br?
 
 This first week was team formation and a practically immediate jump into pre-production planning. Our assigned task and main accomplishment for this week was the completion of our game proposal, temporarily named Project Meteor, which includes sections akin to a game design document. It took a lot of brainstorming, discussions, and arguments, but we eventually came to a mutual understanding of the game's core mechanics and what features will need to be prioritized. It was unfortunate that we couldn't meet again after our initial team formation, but talking regularly over Messenger seemed to keep creativity and productivity flowing. We used a Google Doc to collaboratively write the proposal and iron out misunderstood details quite effectively. Being more tech-focused than art-focused, I had my teammates draw out concept images and storyboards to include in the document while I handled more of the writing, especially in describing what we verbally and informally agreed would be the game's core mechanics.
 
