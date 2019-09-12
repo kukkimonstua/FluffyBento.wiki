@@ -22,3 +22,5 @@ To start off this project, we successfully formed a team, agreed on team code, c
 *Theme*
 
 [![Resogun](https://media.playstation.com/is/image/SCEA/resogun-screen-15-ps4-us-24jun14?$MediaCarousel_Original$)](https://www.youtube.com/watch?v=-xDymfdRdH8&ab_channel=rechyyy)
+
+*Inspiration: Resogun (PS4)*
