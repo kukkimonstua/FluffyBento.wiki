@@ -7,7 +7,10 @@ To start off this project, we successfully formed a team, agreed on team code, c
 ### Idea
 "Project Meteor" is a 2.5D platformer (2D movements but 3D world and characters) where the player has to pick up a sword from the ground to destroy humongous flying meoteorites that are threatening to destroy the entire village. The challenge is, players must hit the "timing window" right or else face consequences of either losing 1 of 3 health or the destruction of everyone, as well as, finding the right swords to fight with. However, these swords are fragile and break after 1 hit and therefore players need to be cautious and time right. 
 
+<figure class="image">
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v1.png" width="250">
+<figcaption>{{ hello }}</figcaption>
+</figure>
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v2.png" width="250">
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Storyboard_v1.jpg" width="500">
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v1.jpg" width="500">
