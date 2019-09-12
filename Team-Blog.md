@@ -13,7 +13,10 @@ To start off this project, we successfully formed a team, agreed on team code, c
 *Gameworld: Japan Edo period*
 
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Storyboard_v1.jpg" width="500">
+
+*Storyboard*
+
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v1.jpg" width="500">
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v2.png" width="500">
 
-*Theme & Storyboard*
+*Theme*
