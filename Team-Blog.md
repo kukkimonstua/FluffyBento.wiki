@@ -1,5 +1,5 @@
 # Week 1
-To start off this project, we successfully formed a team, agreed on team code, created a Google Drive folder for resources and collaboration, and got in touch with one another.
+To start off this project, we successfully formed a team, agreed on team code, created a Google Drive folder for resources and collaboration, and got in touch with one another through Facebook Messenger. Throughout the week, we heavily discussed our ideas through Google Docs and Messenger ([Link to brainstorm](https://docs.google.com/document/d/1QiZBjkWjLGQwQOZdKahxed2NQ4todwXuOknlSmSlYUU/edit?usp=sharing)). Fortunately, we all seemed to agree on a central idea that we liked which then became "Project Meteor" (WIP). We then worked on the proposal together in real-time and kept in communication as we wrote it. ([Link to Proposal](https://docs.google.com/document/d/1ZTL7WnqrFUBvIsaTzRVWtqYSjUJpXLkRg1YKbXpntY4/edit?usp=sharing))
 
 
 
