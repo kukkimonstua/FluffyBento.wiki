@@ -39,5 +39,3 @@ To start off this project, we successfully formed a team, agreed on team code, c
 ![](https://media.giphy.com/media/URvwiIuoPVkb4BEhoN/giphy.gif)
 
 *pickup-hit-destroy*
-
-![](https://media.giphy.com/media/KzDqHhADspu99MKrOf/giphy.gif)
