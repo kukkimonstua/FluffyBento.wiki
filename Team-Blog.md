@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Week 1](#week-1)
+2. [Week 2](#week-2)
+
 # Week 1
 ### Beginnings
 >"The beginning is the most important part of the work." - Plato
@@ -24,3 +28,7 @@ To start off this project, we successfully formed a team, agreed on team code, c
 [![Resogun](https://media.playstation.com/is/image/SCEA/resogun-screen-15-ps4-us-24jun14?$MediaCarousel_Original$)](https://www.youtube.com/watch?v=-xDymfdRdH8&ab_channel=rechyyy)
 
 *Inspiration: Resogun (PS4)*
+
+# Week 2
+### Prototyping
+<video src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/pickup-hit-destroy.mov" width="320" height="200" controls preload></video>
