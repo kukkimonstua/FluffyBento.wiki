@@ -8,6 +8,8 @@ Eventually we will host the project files we will be working on in this repo. Th
 
 # Week 2
 
+![](https://media.giphy.com/media/KzDqHhADspu99MKrOf/giphy.gif)
+
 ![](https://github.com/kukkimonstua/FluffyBento/blob/872d893d113472c9ba0f9fdc77280017296f5b9e/fix%20falling%20to%20oblivion.png)
 
 *bug encounter- infinitely falling to oblivion*
