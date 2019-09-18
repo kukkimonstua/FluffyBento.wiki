@@ -31,4 +31,15 @@ To start off this project, we successfully formed a team, agreed on team code, c
 
 # Week 2
 ### Prototyping
-<video src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/pickup-hit-destroy.mov" width="320" height="200" controls preload></video>
+![camera](https://media.giphy.com/media/hQosG3QY8cYLuiDAoF/giphy.gif)
+![camera](https://media.giphy.com/media/dCKWTmFnas7H4Vftvg/giphy.gif)
+
+*camera*
+
+![](https://media.giphy.com/media/URvwiIuoPVkb4BEhoN/giphy.gif)
+
+*pickup-hit-destroy*
+
+![](https://media.giphy.com/media/KzDqHhADspu99MKrOf/giphy.gif)
+
+*bug encounter- infinitely falling to oblivion*
