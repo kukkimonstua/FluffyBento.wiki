@@ -20,6 +20,6 @@ As for bug fixing for prototype 1, the bug consisted of the player falling into 
 
 *Bug Encounter- Infinitely falling to oblivion. Glitch showed in Unity*
 
-![](https://github.com/kukkimonstua/FluffyBento/blob/872d893d113472c9ba0f9fdc77280017296f5b9e/fix%20falling%20to%20oblivion.png)
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/872d893d113472c9ba0f9fdc77280017296f5b9e/fix%20falling%20to%20oblivion.png" width="700">
 
 *C++ Code. The addition of an if statement fix*
