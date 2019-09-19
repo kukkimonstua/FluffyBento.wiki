@@ -8,8 +8,18 @@ Eventually we will host the project files we will be working on in this repo. Th
 
 # Week 2
 
+My second week consited of fixing bugs, research on shaders, planning for art direction, and discussions about art/story/gameplay. I've taken charge of the art direction and have started to sort out the responsibilities and workflow for the art side of the team. Through in-depth discussions with the team through texting, we have officially decided on the art style we wanted to follow as well as the theme of the game. This is great I can start creating art concepts and research on how to achieve such a style. The style will be similar to the game _Okami_ (2006, [Link to wiki](https://en.wikipedia.org/wiki/%C5%8Ckami)) with the art brush strokes and lightly coloured environments. From here, I started to look at shaders and effects that I can apply easily into Unity on our models. This would help achieve a more connected look and feel with all the models. 
+
+<img src="https://www.allkeyshop.com/blog/wp-content/uploads/Okami-HD-image-1.jpg" width="500">
+
+*Okami in-game shot*
+
+As for bug fixing for prototype 1, the bug consisted of the player falling into oblivion when falling from a height. This is because the player's y speed is multiplied when falling down (gravity) and when colliding with the plane, it just glitches through. To fix this, I hardcoded the player's y position to be at a fixed position if it's y position was less than the plane's y position. Therefore, when the player is **under** the plane, it would be forced to be above the plane.
+
 ![](https://media.giphy.com/media/KzDqHhADspu99MKrOf/giphy.gif)
+
+*Bug Encounter- Infinitely falling to oblivion. Glitch showed in Unity*
 
 ![](https://github.com/kukkimonstua/FluffyBento/blob/872d893d113472c9ba0f9fdc77280017296f5b9e/fix%20falling%20to%20oblivion.png)
 
-*bug encounter- infinitely falling to oblivion*
+*C++ Code. The addition of an if statement fix*
