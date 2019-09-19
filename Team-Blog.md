@@ -11,21 +11,18 @@ To start off this project, we successfully formed a team, agreed on team code, c
 ### Idea
 "Project Meteor" is a 2.5D platformer (2D movements but 3D world and characters) where the player has to pick up a sword from the ground to destroy humongous flying meoteorites that are threatening to destroy the entire village. The challenge is, players must hit the "timing window" right or else face consequences of either losing 1 of 3 health or the destruction of everyone, as well as, finding the right swords to fight with. However, these swords are fragile and break after 1 hit and therefore players need to be cautious and time right. 
 
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v1.png" width="250">
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v2.png" width="250">
-
-*Gameworld: Japan Edo period*
-
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v1.png" width="200">
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v2.png" width="200">
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Storyboard_v1.jpg" width="500">
 
-*Storyboard*
+*Gameworld: Japan Edo period* *Storyboard*
 
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v1.jpg" width="500">
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v2.png" width="500">
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v1.jpg" width="400"> <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v2.png" width="400">
 
 *Theme*
 
-[![Resogun](https://media.playstation.com/is/image/SCEA/resogun-screen-15-ps4-us-24jun14?$MediaCarousel_Original$)](https://www.youtube.com/watch?v=-xDymfdRdH8&ab_channel=rechyyy)
+<a href="https://www.youtube.com/watch?v=-xDymfdRdH8&ab_channel=rechyyy" target="_blank"><img src="https://media.playstation.com/is/image/SCEA/resogun-screen-15-ps4-us-24jun14?$MediaCarousel_Original$" 
+alt="Resogun" width="400" border="10" /></a>
 
 *Inspiration: Resogun (PS4)*
 
