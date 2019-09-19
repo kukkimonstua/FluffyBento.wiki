@@ -13,9 +13,9 @@ To start off this project, we successfully formed a team, agreed on team code, c
 
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v1.png" width="200">
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v2.png" width="200">
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Storyboard_v1.jpg" width="500">
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Storyboard_v1.jpg" width="400">
 
-*Gameworld: Japan Edo period* *Storyboard*
+*Gameworld: Japan Edo period*  &  *Storyboard*
 
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v1.jpg" width="400"> <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v2.png" width="400">
 
