@@ -19,7 +19,8 @@ Again this week we only received some feedback (mostly positive), so there isn't
 
 This week we are all working on the game document, the game has become more and more thought out, we have our character modeling (prototype) ready and is working in Unity, and the game is looking more and more realistic (with graphics and color). Our next goal is to start building the 3D environment (modeling), I will need to start modeling some of the village, houses, and trees for our first game level. Emily and I will start making the modeling list after Wednesday class and potentially start building it right after.
 
-I have also been working on concept art for the game, and it's finally complete. I have drawn some of the Japanese building, water wheel, and sakura trees. Something I realized from drawing is that the black and white drawing itself doesn't take that much of the time but the coloring is, especially coloring with water painting (digital). Therefore, some of the drawing is color some aren't as it takes way too long. But nonetheless, it's still present the theme well and we all agree. 
+I have also been working on concept art for the game, and it's finally complete. I have drawn some of the Japanese building, water wheel, and sakura trees. By the way, I mentioned in the team blog, I use the game "Okami" as my drawing reference because Emily and I really like the drawing style and it fits within our game as well. 
+Something I realized from drawing is that the black and white drawing itself doesn't take that much of the time but the coloring is, especially coloring with water painting (digital). Therefore, some of the drawing is color some aren't as it takes way too long. But nonetheless, it's still present the theme well and we all agree. 
 
 -Concept Art Link:       https://drive.google.com/open?id=1vWyOaau0K9IKFw4G8NlZphpTWTLn1CNf
                          https://drive.google.com/open?id=169C1laP4vvsE0zY5MlQAXJwRzPu_kOVq
