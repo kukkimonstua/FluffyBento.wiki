@@ -13,4 +13,15 @@ After the presentation, we received some feedback. The feedback was mostly posit
  
 Our environment theme has also be set as well. We decided to go with an old Japanese painting style (if it's possible). Although, for this week I am still doing some concept art for the environment and building. I have to see if it actually make sense if we are doing Japanese style and if it will look good. If We were to do it, we will probably build our building and the environment using Maya and convert it into painting style and upload to Unity. Right now Andy has already created some of the game code for our game (basic unity environment, obstacle, character, and movement), so we can most likely start building the prototype starting next week.
 
-Again this week we only received some feedback (mostly positive), so there isn't much to reflect on or improve on. But, the good thing is our game has become more and more clear in terms of goal and the base of the game (unity) has been almost completed.  
+Again this week we only received some feedback (mostly positive), so there isn't much to reflect on or improve on. But, the good thing is our game has become more and more clear in terms of goal and the base of the game (unity) has been almost completed.
+
+# Week 3 personal blog (2019/9/24)
+
+This week we are all working on the game document, the game has become more and more thought out, we have our character modeling (prototype) ready and is working in Unity, and the game is looking more and more realistic (with graphics and color). Our next goal is to start building the 3D environment (modeling), I will need to start modeling some of the village, houses, and trees for our first game level. Emily and I will start making the modeling list after Wednesday class and potentially start building it right after.
+
+I have also been working on concept art for the game, and it's finally complete. I have drawn some of the Japanese building, water wheel, and sakura trees. Something I realized from drawing is that the black and white drawing itself doesn't take that much of the time but the coloring is, especially coloring with water painting (digital). Therefore, some of the drawing is color some aren't as it takes way too long. But nonetheless, it's still present the theme well and we all agree. 
+
+-Concept Art Link:       https://drive.google.com/open?id=1vWyOaau0K9IKFw4G8NlZphpTWTLn1CNf
+                         https://drive.google.com/open?id=169C1laP4vvsE0zY5MlQAXJwRzPu_kOVq
+                         https://drive.google.com/open?id=15UGYG01ZiV9hjuhMPIDHcRvKNvcV1g-4
+
