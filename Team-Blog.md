@@ -46,4 +46,7 @@ William has officially joined the team! For this week, we were mainly working on
 
 At this point, our game has become more and more flushed out. We have some color graphics and 3D prototype character model implemented into the game now, and it seems to be running smoothly. We have fixed some of the character's movement bugs and is currently working on the timing window, character jumping/attacking animation and field obstacles. Other than that the prototype seems to meet our expectation and is going well. The concept art for the game is also finished, we have some water wheel, village house, and sakura trees drawn and colored. Our next goal was to continue upgrading our game periodically and make sure more feature is added, and we are thinking of starting environment modeling after this week's class (we are going to make a list first to see what we will need to model). We will be using Maya to model and then transfer it onto Unity. 
 
-<img src="https://media.giphy.com/media/kaTYnS143O9BCTsSuI/giphy.gif" width="400"> <img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400">
+<img src="https://media.giphy.com/media/kaTYnS143O9BCTsSuI/giphy.gif" width="400"> 
+Player in the "timing window event"
+<img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400">
+Player picking up sword and going into "timing window event"
