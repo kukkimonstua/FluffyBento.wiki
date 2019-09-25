@@ -53,3 +53,7 @@ At this point, our game has become more and more flushed out. We have some color
 <img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400">
 
 *Player picking up sword and running around*
+
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/level%202.png" width="400">
+
+*Level 2*
