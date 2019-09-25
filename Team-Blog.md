@@ -48,8 +48,8 @@ At this point, our game has become more and more flushed out. We have some color
 
 <img src="https://media.giphy.com/media/kaTYnS143O9BCTsSuI/giphy.gif" width="400"> 
 
-Player in the "timing window event"
+*Player in the "timing window event"*
 
 <img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400">
 
-Player picking up sword and running around
+*Player picking up sword and running around*
