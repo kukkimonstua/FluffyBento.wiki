@@ -11,14 +11,14 @@ To start off this project, we successfully formed a team, agreed on team code, c
 ### Idea
 "Project Meteor" is a 2.5D platformer (2D movements but 3D world and characters) where the player has to pick up a sword from the ground to destroy humongous flying meoteorites that are threatening to destroy the entire village. The challenge is, players must hit the "timing window" right or else face consequences of either losing 1 of 3 health or the destruction of everyone, as well as, finding the right swords to fight with. However, these swords are fragile and break after 1 hit and therefore players need to be cautious and time right. 
 
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v1.png" width="200">
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v2.png" width="200">
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v1.png" width="200"> | 
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Gameworld_v2.png" width="200"> | 
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Storyboard_v1.jpg" width="400">
+|:-------------------------:|:-------------------------:|:-------------------------:|
+*Gameworld: Japan Edo period*  | |  *Storyboard*
 
-*Gameworld: Japan Edo period*  &  *Storyboard*
-
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v1.jpg" width="400"> <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v2.png" width="400">
-
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v1.jpg" width="400"> | <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/Theme_v2.png" width="400">
+|:-------------------------:|:-------------------------:|
 *Theme*
 
 <a href="https://www.youtube.com/watch?v=-xDymfdRdH8&ab_channel=rechyyy" target="_blank"><img src="https://media.playstation.com/is/image/SCEA/resogun-screen-15-ps4-us-24jun14?$MediaCarousel_Original$" 
@@ -30,12 +30,12 @@ alt="Resogun" width="400" border="10" /></a>
 ### Prototyping
 ![camera](https://media.giphy.com/media/hQosG3QY8cYLuiDAoF/giphy.gif)
 ![camera](https://media.giphy.com/media/dCKWTmFnas7H4Vftvg/giphy.gif)
-
-*camera*
+:-------------------------:|:-------------------------:
+|*camera*|
 
 ![](https://media.giphy.com/media/URvwiIuoPVkb4BEhoN/giphy.gif)
-
-*pickup-hit-destroy*
+|:-------------------------:|
+|*pickup-hit-destroy*|
 
 On the second week, after getting feedback from the presentation, we have been thinking of our art direction and prototyping. We had a lot of different style in mind but in the end, we still decided to go for the ancient Japanese aesthetic. We believe it is still the best fit for our game. After the decision, Emily has done some research and what art direction we will be taking. She suggest we use art style from "Okami" which we all thought it fit our theme very well.  Howard then, sketched out some of the concept art for this week. He sketched buildings, roads, and trees to present the ancient Japanese feeling so we get the sense of what the environment will look like. It will be easier for us to design the lore and character as well. Emily then also sketched out multiple characters, so we can decide what our main character will look like. Right now we are shifting towards the more fierce-looking character. Finally, Andy has started to do the game narrative and game prototyping with Unity. Together with Emily's help on some bug fixing, the character is now able to move left and right, jump, pick up the sword, pop the meteor, and change camera angle (Please check the Gif above).
 
@@ -46,14 +46,11 @@ William has officially joined the team! For this week, we were mainly working on
 
 At this point, our game has become more and more flushed out. We have some color graphics and 3D prototype character model implemented into the game now, and it seems to be running smoothly. We have fixed some of the character's movement bugs and is currently working on the timing window, character jumping/attacking animation and field obstacles. Other than that the prototype seems to meet our expectation and is going well. The concept art for the game is also finished, we have some water wheel, village house, and sakura trees drawn and colored. Our next goal was to continue upgrading our game periodically and make sure more feature is added, and we are thinking of starting environment modeling after this week's class (we are going to make a list first to see what we will need to model). We will be using Maya to model and then transfer it onto Unity. 
 
-<img src="https://media.giphy.com/media/kaTYnS143O9BCTsSuI/giphy.gif" width="400"> 
+<img src="https://media.giphy.com/media/kaTYnS143O9BCTsSuI/giphy.gif" width="400"> | <img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400">
+:-------------------------:|:-------------------------:
+*Player in the "timing window event"* | *Player picking up sword and running around*
 
-*Player in the "timing window event"*
+|<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/level%202.png" width="400">|
+|:-------------------------:|
+|*Level 2*|
 
-<img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400">
-
-*Player picking up sword and running around*
-
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/level%202.png" width="400">
-
-*Level 2*
