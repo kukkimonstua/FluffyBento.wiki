@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Week 1](#week-1)
+2. [Week 2](#week-2)
+3. [Week 3](#week-3)
+
 # Week 1
 
 This first week was team formation and pre-production planning. I kicked it off by creating the FluffyBento repo on Github, Wiki for team blogging, and team logo. I also started getting familiar with Github and markdown language to format the Wiki for better readability.
@@ -16,10 +21,20 @@ My second week consited of fixing bugs, research on shaders, planning for art di
 
 As for bug fixing for prototype 1, the bug consisted of the player falling into oblivion when falling from a height. This is because the player's y speed is multiplied when falling down (gravity) and when colliding with the plane, it just glitches through. To fix this, I hardcoded the player's y position to be at a fixed position if it's y position was less than the plane's y position. Therefore, when the player is **under** the plane, it would be forced to be above the plane.
 
-![](https://media.giphy.com/media/KzDqHhADspu99MKrOf/giphy.gif)
+![](https://media.giphy.com/media/KzDqHhADspu99MKrOf/giphy.gif) | <img src="https://github.com/kukkimonstua/FluffyBento/blob/872d893d113472c9ba0f9fdc77280017296f5b9e/fix%20falling%20to%20oblivion.png" width="400">
+:-------------------------:|:-------------------------:
+*Bug Encounter- Infinitely falling to oblivion. Glitch showed in Unity* | *C++ Code. The addition of an if statement fix*
 
-*Bug Encounter- Infinitely falling to oblivion. Glitch showed in Unity*
+# Week 3
 
-<img src="https://github.com/kukkimonstua/FluffyBento/blob/872d893d113472c9ba0f9fdc77280017296f5b9e/fix%20falling%20to%20oblivion.png" width="700">
+This week I started to work on the art and animation prototypes. I experimented with shaders, models, materials, and textures that I found online. These include the shaders that I researched on the first week and what I did was apply them in Unity to the models. The result was not what I expected and so I need to research more on shaders or perhaps another way to create the effect I imagined (okami thick strokes). I've also applied a "fireball" texture on the meteors that is quite nice. It is animated to look like the sphere is "magma-like". In addition, the plane has been replaced with a terrain. This is so that we can add in hills/dips and mountains for dynamism. 
 
-*C++ Code. The addition of an if statement fix*
+<img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/look%20up%20angle.png" width="700">
+
+*Overview of meteors, temple, skybox, and ground*
+
+With these in place, I have also started to prototype level 2 with the scenary and buildings.
+
+<img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400"> | <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/level%202.png" width="400">
+:-------------------------:|:-------------------------:
+*Player picking up sword and running around*            |  *Level 2*
