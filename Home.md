@@ -6,4 +6,4 @@ Welcome to team FluffyBento!
 * ## [Andy Bae](https://github.com/kukkimonstua/FluffyBento/wiki/Andy)
 * ## [Howard Chu](https://github.com/kukkimonstua/FluffyBento/wiki/Howard)
 * ## [Emily Chow](https://github.com/kukkimonstua/FluffyBento/wiki/emily)
-* ## [WilliamLore](https://github.com/kukkimonstua/FluffyBento/wiki/william)
+* ## [William Lore](https://github.com/kukkimonstua/FluffyBento/wiki/william)
