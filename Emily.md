@@ -27,7 +27,7 @@ As for bug fixing for prototype 1, the bug consisted of the player falling into 
 
 # Week 3
 
-This week I started to work on the art and animation prototypes. I experimented with shaders, models, materials, and textures that I found online. These include the shaders that I researched on the first week and what I did was apply them in Unity to the models. The result was not what I expected and so I need to research more on shaders or perhaps another way to create the effect I imagined (okami thick strokes). I've also applied a "fireball" texture on the meteors that is quite nice. It is animated to look like the sphere is "magma-like". In addition, the plane has been replaced with a terrain. This is so that we can add in hills/dips and mountains for dynamism. 
+This week I started to work on the art and animation prototypes. I experimented with shaders, models, materials, and textures that I found online. These include the shaders that I researched on the first week and what I did was apply them in Unity to the models. The result was not what I expected and so I need to research more on shaders or perhaps another way to create the effect I imagined (okami thick strokes). I've also applied a "fireball" texture on the meteors that is quite nice. It is animated to look like the sphere is "magma-like". In addition, the plane has been replaced with a terrain. This is so that we can add in hills/dips and mountains for dynamism. However with terrains, because our system moves the character through rotating the world and not using velocity/force, the player goes through the terrain when going too fast.
 
 <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/look%20up%20angle.png" width="700">
 
