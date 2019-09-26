@@ -33,7 +33,7 @@ This week I started to work on the art and animation prototypes. I experimented 
 
 *Overview of meteors, temple, skybox, and ground*
 
-With these in place, I have also started to prototype level 2 with the scenary and buildings.
+With these in place, I have also started to prototype level 2 with the scenary and buildings. Level 2 will feature tall buildings that the player will have to climb and jump over if they want to get to the other side. Also, falling down in between the cracks will add to that challenge. In addition, I created a prototype character model that I animated and scripted to play when walking left or right.
 
 <img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400"> | <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/level%202.png" width="400">
 :-------------------------:|:-------------------------:
