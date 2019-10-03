@@ -2,6 +2,7 @@
 1. [Week 1](#week-1)
 2. [Week 2](#week-2)
 3. [Week 3](#week-3)
+4. [Week 4](#week-4)
 
 # Week 1
 
@@ -38,3 +39,7 @@ With these in place, I have also started to prototype level 2 with the scenary a
 <img src="https://media.giphy.com/media/JtAeLA1MUSZ5e2jf45/giphy.gif" width="400"> | <img src="https://github.com/kukkimonstua/FluffyBento/blob/Wiki/level%202.png" width="400">
 :-------------------------:|:-------------------------:
 *Player picking up sword and running around*            |  *Level 2*
+
+# Week 4
+
+As we kicked off to complete the first playable prototype, I started to come up with creative obstacles and platforms the Player has to go through in the world. By creating these obstacles, I can then start level designing as we finalize what game mechanics we want the player to have such as **momentum, sliding, wall jumping, and double jumping**. Knowing the mechanics, I can start level designing and grayblocking and imagining all the possible mechanics I can utilize. This week I taught Howard how to use Unity and told him to start placing grayblocks around the world. With this first iteration, I can now clearly see how 
