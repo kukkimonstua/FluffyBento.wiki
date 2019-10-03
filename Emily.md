@@ -46,7 +46,8 @@ This week I taught Howard how to use Unity and told him to start placing grayblo
 
 ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/mechanics_1.jpg?raw=true) | ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/mechanics_2.jpg?raw=true) |  ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/mechanics_3.jpg?raw=true) 
 :-------------------------:|:-------------------------:|:-------------------------:|
-. | *Mechanics and Obstacles: How to portray them within the environment* | .
+<p align="center"> *Mechanics and Obstacles: How to portray them within the environment* </p>
+
 
 ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/leveldesign_v1.jpg?raw=true)
 |:-------------------------:|
