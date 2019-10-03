@@ -43,3 +43,9 @@ With these in place, I have also started to prototype level 2 with the scenary a
 # Week 4
 
 This week I taught Howard how to use Unity and told him to start placing grayblocks around the world. With this first iteration, I can now clearly see how objects can be placed around the world to utilize the 3D environment better to create a dynamic world. As we kicked off to complete the first playable prototype, I started to come up with creative obstacles and platforms the Player has to go through in the world. By creating these obstacles, I can then start level designing as we finalize what game mechanics we want the player to have such as **momentum, sliding, wall jumping, and double jumping**. Knowing the mechanics, I started to level design through sketching a top down view of the world and imagining all the possible mechanics/obstacles I can utilize. I also looked into adding  third party clothing to the player character model as he is shirtless right now. By finding outside sources, I can learn and experiment them and create something original easier.
+
+<img src="
+https://github.com/kukkimonstua/FluffyBento/blob/Wiki/mechanics_1.jpg" width="400"> | <img src="
+https://github.com/kukkimonstua/FluffyBento/blob/Wiki/mechanics_2.jpg" width="400">
+|:-------------------------:|:-------------------------:|
+*Mechanics and Obstacles: How to portray them within the environment*
