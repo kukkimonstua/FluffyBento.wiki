@@ -3,6 +3,8 @@
 2. [Week 2](#week-2)
 3. [Week 3](#week-3)
 4. [Week 4](#week-4)
+5. [Week 5](#week-5)
+6. [Week 6](#week-6)
 
 # Week 1
 
@@ -52,3 +54,15 @@ This week I taught Howard how to use Unity and told him to start placing grayblo
 ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/leveldesign_v1.jpg?raw=true)
 |:-------------------------:|
 *Level Design v1 Sketch*
+
+# Week 5
+
+
+# Week 6
+This week I took the draft character model (player model) I created from VRoid and modeled clothes over it, using the concept art I requested from an external source (Yoher Wang). It took a while to figure out how to model clothes as it was my second time doing it. The process was: First import the reference images (concept art), then going into a 2D view, start off with a simple plane and extrude from the bottom up. This helped me model the front part of each component. However if the clothing was very close to the body such as the cuff and inside shirt, I take the body mesh, select the faces that the clothing would cover up and duplicate it. This is a fast process to create clothing that would have good topology. Using the same strategy I made pants, a sash, sandals, hand cuff, and 3 layers for the body: a white shirt, an orange shirt, and a long sleeved half jacket (haori). With each component modeled, next came the rigging. When rigging, I started on the body first and dealt with any problematic vertex that were rigged to the wrong bones.
+
+![](https://media.discordapp.net/attachments/375180019510804482/632948546362015757/unknown.png) | ![](https://cdn.discordapp.com/attachments/466114482704482322/634264758119301121/unknown.png) |  ![](https://cdn.discordapp.com/attachments/375180019510804482/634264328677097482/unknown.png)
+:-------------------------:|:-------------------------:|:-------------------------:|
+<p align="center"> *Character Modeling: Stages from left to right - Modeling, Rigging, and outcome* </p>
+
+Originally I made a hakama (skirt-like pants) but that proved to be very difficult to rig and I made trousers instead. <img src="https://images-na.ssl-images-amazon.com/images/I/61lUZ%2B0IA1L._UX679_.jpg" width="300">
