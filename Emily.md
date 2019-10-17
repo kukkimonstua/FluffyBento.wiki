@@ -48,7 +48,7 @@ This week I taught Howard how to use Unity and told him to start placing grayblo
 
 ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/mechanics_1.jpg?raw=true) | ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/mechanics_2.jpg?raw=true) |  ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/mechanics_3.jpg?raw=true) 
 :-------------------------:|:-------------------------:|:-------------------------:|
-<p align="center"> *Mechanics and Obstacles: How to portray them within the environment* </p>
+<p align="center"> <em>Mechanics and Obstacles: How to portray them within the environment</em> </p>
 
 
 ![](https://github.com/kukkimonstua/FluffyBento/blob/Wiki/leveldesign_v1.jpg?raw=true)
@@ -63,7 +63,8 @@ This week I took the draft character model (player model) I created from VRoid a
 
 ![](https://media.discordapp.net/attachments/375180019510804482/632948546362015757/unknown.png) | ![](https://cdn.discordapp.com/attachments/466114482704482322/634264758119301121/unknown.png) |  ![](https://cdn.discordapp.com/attachments/375180019510804482/634264328677097482/unknown.png)
 :-------------------------:|:-------------------------:|:-------------------------:|
-<p align="center"> *Character Modeling: Stages from left to right - Modeling, Rigging, and outcome* </p>
+
+<p align="center"> <em>Character Modeling: Stages from left to right - Modeling, Rigging, and outcome</em> </p>
 
 Originally I made a hakama (skirt-like pants) but that proved to be very difficult to rig and I made trousers instead.
  
