@@ -65,4 +65,5 @@ This week I took the draft character model (player model) I created from VRoid a
 :-------------------------:|:-------------------------:|:-------------------------:|
 <p align="center"> *Character Modeling: Stages from left to right - Modeling, Rigging, and outcome* </p>
 
-Originally I made a hakama (skirt-like pants) but that proved to be very difficult to rig and I made trousers instead. <img src="https://images-na.ssl-images-amazon.com/images/I/61lUZ%2B0IA1L._UX679_.jpg" width="300">
+Originally I made a hakama (skirt-like pants) but that proved to be very difficult to rig and I made trousers instead. 
+<img src="https://images-na.ssl-images-amazon.com/images/I/61lUZ%2B0IA1L._UX679_.jpg" width="200">
