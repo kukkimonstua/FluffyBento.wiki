@@ -41,3 +41,14 @@ This week was mostly acting on last week's and this week's playtesting feedback 
 A very new piece of feedback we received was the fact that losing a sword regardless of passing or failing the timing window was too punishing, especially since the meteor that doesn't get destroyed would usually be close to triggering a game over. This is a SIGNIFICANT change to our flow, but we agreed that letting the player lose health, but keep their sword would be a better experience since they could immediately try again, learn, and survive. This week also included a lot of merging branches as the player model and the pause menu were completed to alpha stage. It resulted in some features getting rolled back so we will need to discuss our standardized procedure for commits very soon.
 
 More playtesting is planned for this upcoming week, especially now that we have an updated core loop. I am optimistic so far because several playtesters explained their actions and strategies within the current level design, and they were largely within our predicted player behaviours.
+
+# Week 7 (23-10-19)
+This week included massive GUI revamps and some state machine system implementation for the whole game so that it becomes possible to "win" the game based on how many meteors they destroy. Other features planned for future levels such as the different meteor types requiring specific meteors to be destroyed and smaller meteors that fly around and potentially hurt the player were also prototyped and immediately playtested. Feedback for the flying meteors were mainly positive, especially since they add tension to what would normally be simple running around. Around a third of our planned animations for the player and GUI were also added in, which I believe correlates with our most recent playtesters actually expressing a desire to play again even after their interviews were complete.
+
+![](https://imgur.com/5kcJhHO)
+
+Since technical features were mostly in and tested a decent amount, we used the feedback we received to examine our current placeholder art and make decisions on our general art direction. This includes GUI icons, fonts, colour scheme, and special effects. Meteors now look more intimidating, and the GUI prompts make it more clear what the player is supposed to do, all while keeping in a similar artistic style.
+
+![](https://imgur.com/J9JX7u4)
+
+The next step is to address an issue commonly encountered by our first time player: having no initial direction and being overwhelmed by all the meteors appearing. We have a design for our first "ramp" in the level that will be low stakes and teach the player what to do without verbal instruction, but it will require more technical implementation before it can be tested. This will be my main task for the week while the others continue developing more art and technical systems for our overall game.
