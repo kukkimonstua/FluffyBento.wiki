@@ -6,6 +6,7 @@
 5. [Week 5](#week-5)
 6. [Week 6](#week-6)
 
+
 # Week 1
 
 This first week was team formation and pre-production planning. I kicked it off by creating the FluffyBento repo on Github, Wiki for team blogging, and team logo. I also started getting familiar with Github and markdown language to format the Wiki for better readability.
@@ -70,3 +71,18 @@ Originally I made a hakama (skirt-like pants) but that proved to be very difficu
 |:-------------------------:|:-------------------------:|:-------------------------:|
 
 <p align="center"> <em>Character Modeling: Stages from left to right - Modeling, Rigging, and outcome</em> </p>
+
+# Week 7
+This week I mainly worked on the visualization of the environment (terrain), objects, effects, and timing window cutscene.
+## Environment - Terrain:
+Updates to terrain include, details and painting texures. Grass detail was added/painted on to the terrain. There was performance issues on laptops, however, it ran fine when on my desktop. This means that there is too much detail and needs to be optimized. However, this could be fixed by lowering the culling of detail. I updated the water texture to fit a more toony feel as the model and objects follow this rule.
+Another environment update is the skybox, the new one I picked contains a more toony feel, however, it lacks urgency and is too happy feely.
+
+## Objects:
+I updated the shaders and textures on the meteor, torii gates, grayblocks, and boats, going for a cel-shaded feel. I added a new shader called 'Ark-Toon' that I discovered instead of the 'VMR-Toon' shader. This 'Ark-Toon' shader offered a larger variety of options to tweak such as shadows. The meteor now has a new model as well as texture, it now looks more like a meteor instead of a fireball. Realizing that the boats were not scaled quite right, I rescaled them.
+
+## Effects - Sword & Meteor:
+The sword has a better effect where there is a magic ring around it. This allows for more visibility of the world as well as the sword. It also puts attention to the sword, clearly indicating that this is important. The meteor now has a flame particle effect that looks like it's falling down from the sky. This effect can be changed easily through Unity which allows for flexibility and reusability.
+
+## Timing Window:
+I've started to work on the storyboarding the animation for the "epic" sequence that happens when you move to destroy the meteor. I have gotten approval from my teammates and have discussed the way to implement this. To do this, I would manually animate everything (similar to animating in Maya) and the whole sequence will play like a movie.
