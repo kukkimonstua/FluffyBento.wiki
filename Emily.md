@@ -5,6 +5,7 @@
 4. [Week 4](#week-4)
 5. [Week 5](#week-5)
 6. [Week 6](#week-6)
+7. [Week 7](#week-7)
 
 
 # Week 1
