@@ -46,3 +46,7 @@ Starting next week, I will be focusing on the in-game animation for the characte
 # Week 8 Personal blog (2019/10/30)
 
 This week is the final stage of alpha code documents, so I didn't really do much to the game other than working on the alpha code documentation. I updated a few GUI for the games like the destroyed meteor icon, new displaying fonts, and new swords UI (still working on it). I started to do some of the modelings for the obstacles/platforms at level one as well, but haven't completed yet. I am also about to start the character animation which hopefully will be all finish together with obstacles/platforms models next week. 
+
+# Week 9 Personal blog (2019/11/6)
+
+After the industry crit we kind of know what we will implement (mostly minimap and cutscene). I might need to start planning the animation for the character in the cutscene as soon as possible. This week the GUI is fully completed so I mainly work on the modeling for level 1 (took longer than expected). I have modeled houses, shrine towers, roofs, and mountains. The roof took a really long time as it consists of many tiles. Level 1's map is looking pretty flesh out right now. Just need to put on textures and it should be complete. Starting next week I will probably start doing the animation for the character and level 2 modeling. 
