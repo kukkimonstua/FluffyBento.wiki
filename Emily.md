@@ -7,6 +7,7 @@
 6. [Week 6](#week-6)
 7. [Week 7](#week-7)
 8. [Week 8](#week-8)
+9. [Week 9](#week-9)
 
 
 # Week 1
@@ -90,3 +91,5 @@ The sword has a better effect where there is a magic ring around it. This allows
 I've started to work on the storyboarding the animation for the "epic" sequence that happens when you move to destroy the meteor. I have gotten approval from my teammates and have discussed the way to implement this. To do this, I would manually animate everything (similar to animating in Maya) and the whole sequence will play like a movie.
 
 # Week 8
+
+# Week 9
