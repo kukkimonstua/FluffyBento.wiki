@@ -93,3 +93,4 @@ I've started to work on the storyboarding the animation for the "epic" sequence 
 # Week 8
 
 # Week 9
+This week, I started to create the timing window event animation. It was really challenging to implement this because I not only needed to revise my storyboard as I went along, but also think outside the box. I had taken my inspiration from _Persona 5's_ "All out attack" which features anime like cut ins and silhouettes. I wanted to use the 3D aspect as well as put in 2D cut ins for the anime-feel. To do this, I created sprites in _Clip Studio Paint_ as well as transparent sprites to do transitions. Using a tool that adds a brush like feel to the paint, I made stylized sprites. I also used the particle systems' trail effect in Unity to create a slashing effect. After creating all the assets, I used Unity's Timeline to create the sequence animation and allow for event triggers to be used in game.
