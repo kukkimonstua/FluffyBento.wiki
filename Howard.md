@@ -58,3 +58,7 @@ This week I mainly just working on the level 1 models, it was a little behind sc
 # Week 11 Personal blog (2019/11/20)
 
 This week is the final week of Beta code documents, so I mainly focus on writing that. I updated a few models for level one and level three, and also texture them so they look good and fit with our theme. I also made some victory screen (3D models) but is currently discussing with my team on how to implement that into our game. Finally, I did some game testing and QA myself to ensure all the levels, meteors, and swords are working properly. Starting next week, I will finish level two models as soon as possible so Emily and I can start texturing them and complete all the levels in our game. Almost at the end of the term! 
+
+# Week 12 Personal blog (2019/11/27)
+
+2 weeks left from the end of the semester! This week I mainly did the graphic/art for the game. I made a new game menu scroll as the old one looks weird and kind of ugly. I also made a 2D animated flame + fire particle background that will be playing behind the menu scroll when the game first opens. I have also done some game testing and QA for the game making sure there's no bug and everything is working. On the art side, everything seems to be getting close to the finish, so there's isn't that much for me to do anymore (art), therefore, I can concentrate on the game testing/balancing now. For next week (final week), I will probably be working on the game trailer and final document and finish level 2 if it hasn't been finished. 
