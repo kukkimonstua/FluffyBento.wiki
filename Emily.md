@@ -8,6 +8,10 @@
 7. [Week 7](#week-7)
 8. [Week 8](#week-8)
 9. [Week 9](#week-9)
+9. [Week 10](#week-10)
+9. [Week 11](#week-11)
+9. [Week 12](#week-12)
+9. [Week 13](#week-13)
 
 
 # Week 1
@@ -94,3 +98,11 @@ I've started to work on the storyboarding the animation for the "epic" sequence 
 
 # Week 9
 This week, I started to create the timing window event animation. It was really challenging to implement this because I not only needed to revise my storyboard as I went along, but also think outside the box. I had taken my inspiration from _Persona 5's_ "All out attack" which features anime like cut ins and silhouettes. I wanted to use the 3D aspect as well as put in 2D cut ins for the anime-feel. To do this, I created sprites in _Clip Studio Paint_ as well as transparent sprites to do transitions. Using a tool that adds a brush like feel to the paint, I made stylized sprites. I also used the particle systems' trail effect in Unity to create a slashing effect. After creating all the assets, I used Unity's Timeline to create the sequence animation and allow for event triggers to be used in game.
+
+# Week 10
+
+# Week 11
+
+# Week 12
+
+# Week 13
