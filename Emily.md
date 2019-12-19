@@ -106,3 +106,4 @@ This week, I started to create the timing window event animation. It was really 
 # Week 12
 
 # Week 13
+For the last push of the project, I focused on making sure level 2 (which was a different environment) did not have any bugs or issues with the platforming, as weel as improving on the performance. For the performance, I used a plug-in from Unity that combined models and created texture atlases automatically. This allows for better performance as the computer doesn't have to processes as much textures separately. There were however, lots of issues when applying this plug-in. For example, the models that we used from Unity store were not all optimized for this type of application. As a result, I had to combine, and un-combine lots of times to experiment which took a long time since the textures were big files.
